@@ -60,5 +60,5 @@ php artisan serve
 ## Authentication
 
 Send the token with every protected request:
-
+| GET | /api/user | Get the authenticated user |
 Authorization: Bearer YOUR_TOKEN
